@@ -11,4 +11,4 @@ Results:
 Training accuracy: ~88%
 Test accuracy: ~83%
 
-Note: In this first version, data was shuffled before splitting. This means test accuracy reflects random holdout performance, not strict time-series forecasting. Future iterations will use a chronological split.
+Note: In this first version, data was shuffled before splitting. This means test accuracy reflects random holdout performance, not strict time series forecasting. Future iterations will use a chronological split.
